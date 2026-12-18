@@ -1,0 +1,1 @@
+# Proguard rules for MIKHAYLACOMP STB REPAIR MOBILE.
